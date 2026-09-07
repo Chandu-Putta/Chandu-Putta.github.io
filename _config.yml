@@ -1,0 +1,12 @@
+title: Naga Chand Putta
+description: Notes on engineering, FinOps, and open source
+theme: minima
+minima:
+  skin: auto
+  social_links:
+    - { platform: github, user_url: "https://github.com/Chandu-Putta" }
+
+show_excerpts: true
+
+plugins:
+  - jekyll-feed

@@ -1,6 +1,7 @@
 ---
 layout: home
-title: Home
+title: Blog
+permalink: /blog/
 ---
 
 Hi, I'm Naga Chand Putta — I work across Java, React/TypeScript, AWS, and FinOps.
